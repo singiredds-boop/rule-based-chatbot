@@ -1,0 +1,8 @@
+nltk
+flask
+numpy
+pandas
+jupyter
+matplotlib
+numpy
+pandas
